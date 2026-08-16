@@ -9,3 +9,4 @@
 
 # 루트 .gitignore 자체는 포함
 !.gitignore
+/.metadata/
